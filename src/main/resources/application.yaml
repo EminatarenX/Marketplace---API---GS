@@ -1,0 +1,9 @@
+
+spring:
+    application:
+        name: marketplace
+app:
+  id-api: API001
+  microservice-name: TMarketplace
+  version: 1.0.0
+  log-trace-active: true
